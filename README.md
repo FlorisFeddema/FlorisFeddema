@@ -8,7 +8,7 @@ I build and run cloud native platforms, write Go, and spend way too much time on
 - ☸️ **Kubernetes** is my daily driver: GitOps, operators, observability and storage
 - 🐹 **Go** is my language of choice for tooling, exporters and operators
 - ☁️ Cloud native in general: if it's in the CNCF landscape, I've probably tried it
-- 🚀 [**Golden Kubestronaut**](https://www.cncf.io/training/kubestronaut/): I hold every CNCF certification plus the LFCS
+- 🚀 [**Golden Kubestronaut**](https://www.cncf.io/training/kubestronaut/): I hold every CNCF certification plus the LFCS, and I'm the first Golden Kubestronaut in Limburg
 - 🔭 Currently building [operatarr](https://github.com/FlorisFeddema/operatarr) and [extended-ceph-exporter](https://github.com/FlorisFeddema/extended-ceph-exporter)
 - 🔁 Always tinkering on my [homelab](https://github.com/FlorisFeddema/homelab) and the [k8s-at-our-homes](https://github.com/k8s-at-our-homes/helm-charts) Helm charts
 - ✉️ Reach me at [admin@feddema.dev](mailto:admin@feddema.dev) or on [LinkedIn](https://www.linkedin.com/in/florisfeddema)
