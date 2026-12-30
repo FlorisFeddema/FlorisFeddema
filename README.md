@@ -1,34 +1,50 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Floris Feddema
-======================================================================================================================================
+<a href="https://www.cncf.io/training/kubestronaut/"><img align="right" src="assets/golden-kubestronaut.svg" alt="Golden Kubestronaut" width="140" /></a>
 
-Kubernetes and Platform Engineer
-----------------------
+# Hi, I'm Floris Feddema 👋
 
-* 🌍  I'm based in Eindhoven, The Netherlands
-* ✉️  You can contact me at [admin@feddema.dev](mailto:admin@feddema.dev)
-* 🧠  I'm learning Golang
-* ⚡  I have the Certified Kubernetes Administrator (CKA) and Certified Kubernetes Application Developer (CKAD) certifications
+**Kubernetes & Platform Engineer** at [Info Support B.V.](https://www.infosupport.com), based in Roermond, The Netherlands.
+I build and run cloud native platforms, write Go, and spend way too much time on my homelab.
 
-### Socials
+- ☸️ **Kubernetes** is my daily driver: GitOps, operators, observability and storage
+- 🐹 **Go** is my language of choice for tooling, exporters and operators
+- ☁️ Cloud native in general: if it's in the CNCF landscape, I've probably tried it
+- 🚀 [**Golden Kubestronaut**](https://www.cncf.io/training/kubestronaut/): I hold every CNCF certification plus the LFCS
+- 🔭 Currently building [operatarr](https://github.com/FlorisFeddema/operatarr) and [extended-ceph-exporter](https://github.com/FlorisFeddema/extended-ceph-exporter)
+- 🔁 Always tinkering on my [homelab](https://github.com/FlorisFeddema/homelab) and the [k8s-at-our-homes](https://github.com/k8s-at-our-homes/helm-charts) Helm charts
+- ✉️ Reach me at [admin@feddema.dev](mailto:admin@feddema.dev) or on [LinkedIn](https://www.linkedin.com/in/florisfeddema)
 
-<p > 
-    <a href="https://www.github.com/FlorisFeddema" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a>
-    <a href="https://www.linkedin.com/in/florisfeddema" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a>
-</p>
+> *Passed every CNCF exam. Still type `kubectl get pods` three times before I believe it.*
 
-### Badges
-<!--START_SECTION:badges-->
-[![KCSA: Kubernetes and Cloud Native Security Associate](https://images.credly.com/size/80x80/images/67dd8a95-8876-4051-9cb9-3d97c204f85a/image.png)](http://www.credly.com/badges/cb787894-88d9-4275-8ead-9f5da9ff573f "KCSA: Kubernetes and Cloud Native Security Associate")
-[![KCNA: Kubernetes and Cloud Native Associate](https://images.credly.com/size/80x80/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png)](http://www.credly.com/badges/c419e432-58b8-4012-a0ff-66495e50b4a3 "KCNA: Kubernetes and Cloud Native Associate")
-[![eBPF Getting Started](https://images.credly.com/size/80x80/images/3776203d-2d28-4237-947b-9565e294b4d3/image.png)](http://www.credly.com/badges/931e669b-b14d-484f-a819-9c95a713657f "eBPF Getting Started")
-[![CKAD: Certified Kubernetes Application Developer](https://images.credly.com/size/80x80/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob)](http://www.credly.com/badges/b2744c47-881b-441b-93dc-7da7dbd131ea "CKAD: Certified Kubernetes Application Developer")
-[![LFS258: Kubernetes Fundamentals](https://images.credly.com/size/80x80/images/123746a7-fbbe-4fdd-9c0c-f0254e53292a/blob)](http://www.credly.com/badges/194a4e7f-9529-4d7c-8339-a157639499ea "LFS258: Kubernetes Fundamentals")
-[![CKA: Certified Kubernetes Administrator](https://images.credly.com/size/80x80/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png)](http://www.credly.com/badges/998650ca-9207-4252-9529-9487309ad4db "CKA: Certified Kubernetes Administrator")
-<!--END_SECTION:badges-->
+## 📌 Featured projects
 
-### My GitHub Stats
+| Project | Description |
+| --- | --- |
+| 🏠 [**homelab**](https://github.com/FlorisFeddema/homelab) | My Talos-based Kubernetes homelab, managed fully GitOps-style with Argo CD and Helm. It runs 50+ apps across networking, storage, monitoring, media and home automation. |
+| ⎈ [**k8s-at-our-homes/helm-charts**](https://github.com/k8s-at-our-homes/helm-charts) | A shared, community-maintained Helm chart repository for self-hosted apps like Home Assistant, Immich, AdGuard, Gatus and Mealie. |
+| 🎬 [**operatarr**](https://github.com/FlorisFeddema/operatarr) | A Kubernetes operator written in Go that deploys and manages the \*arr stack (Sonarr, Radarr, Lidarr, …). |
+| 📊 [**extended-ceph-exporter**](https://github.com/FlorisFeddema/extended-ceph-exporter) | A Prometheus exporter written in Go that adds the Ceph/RGW bucket and user metrics missing from the default Rook exporter. |
 
-<a href="http://www.github.com/FlorisFeddema"><img src="https://github-readme-stats.vercel.app/api?username=FlorisFeddema&show_icons=true&hide=&count_private=true&title_color=a855f7&text_color=ffffff&icon_color=a855f7&bg_color=1c1917&hide_border=true&show_icons=true" alt="FlorisFeddema's GitHub stats" /></a>
+> *There are 8 letters between the k and the s in k8s, and 50+ apps between me and a good night's sleep.*
 
-<a href="http://www.github.com/FlorisFeddema"><img src="https://github-readme-streak-stats.herokuapp.com/?user=FlorisFeddema&stroke=ffffff&background=1c1917&ring=a855f7&fire=a855f7&currStreakNum=ffffff&currStreakLabel=a855f7&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+## 🏡 The homelab
 
+My [homelab](https://github.com/FlorisFeddema/homelab) is where I experiment with cloud native tooling:
+
+- **OS:** [Talos Linux](https://www.talos.dev/), an immutable, API-driven OS for Kubernetes nodes
+- **Networking:** Cilium and UniFi
+- **GitOps:** Argo CD app-of-apps with a Helm chart for each product
+- **Storage:** Rook-Ceph
+- **Observability:** Prometheus, Grafana and custom exporters
+- **Dependencies:** kept up to date by Renovate
+
+> *My homelab has 99.9% uptime. The other 0.1% is me "just quickly upgrading Talos".*
+
+## ⎈ k8s-at-our-homes
+
+Together with other homelabbers, I maintain [k8s-at-our-homes/helm-charts](https://github.com/k8s-at-our-homes/helm-charts): a shared set of Helm charts for running self-hosted apps on Kubernetes. Use it, open an issue or send a PR:
+
+```bash
+helm repo add k8s-at-our-homes https://k8s-at-our-homes.github.io/helm-charts/
+```
+
+Feel free to look around, borrow ideas or open an issue! ⭐
